@@ -2,6 +2,7 @@
 code_path = fileparts(which(mfilename));
 repo_path = fileparts(code_path);
 addpath(genpath(repo_path));
+rmpath(genpath(fullfile(repo_path,'code','extra'))); % code/extra holds unmaintained code no longer in the manuscript; keep it off the path so it can't shadow active scripts
 
 % set up default plotting behavior
 set(groot,'defaultfigurecolor','w');
