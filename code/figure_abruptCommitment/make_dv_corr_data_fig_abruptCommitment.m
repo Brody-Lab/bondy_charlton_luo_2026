@@ -19,6 +19,9 @@ path = ["A324_2023_07_19a";
     "C211_2023_12_31"];
 
 clear data
+% D:\DVs_latest is a local copy of the cluster DV run 2026_03_19_10_15_00:
+%   /jukebox/brody/abondy/UberPhys/DVs/2026_03_19_10_15_00/<session>_DVs.mat
+% (made with DV.calculate_dvs_batch, UberPhys repo, with 'by_hemisphere',false,'causal',true,'frozen',false).
 for i=1:numel(path)
     data{i} = load("D:\DVs_latest\" + path(i) + "_DVs.mat");
 end
