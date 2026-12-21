@@ -1,5 +1,4 @@
 fig_path=fileparts(which(mfilename));
-params.thre_trial = 1200;
 %make_dv_corr_data_fig_abruptCommitment;
 %trilinear_fits;
 regions = DV.get_brain_regions;

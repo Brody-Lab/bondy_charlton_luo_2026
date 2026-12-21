@@ -48,8 +48,7 @@ params.thre_DV_bef = -0.4;
 params.thre_DV_aft = 0.6;
 params.offset=0;
 params.nboot=300;
-params.thre_trial = 1200;
-% trial threshold in column mean
+params.thre_trial = 1200; % sets only where the curves in Fig 7j (top) end; the column means (Fig 7k-m) use no trial threshold
 params.nfold = 5; % cross-validation folds ('union_cv')
 params.cv_seed = 101; % random seed for the fold assignment ('union_cv')
 
@@ -61,11 +60,10 @@ time_DV = round(params.thre_DV_bef:0.05:params.thre_DV_aft,3)+params.offset;
 %% The whole correlation matrix
 % Compute the correlation matrix and trial numbers
 [corr_mat, corr_num] = corrMatrix(delta_clicks_aligned, DV_aligned);
-% Pixels above threshold trial number
+% For each click time, the first DV time with fewer than params.thre_trial trials
 
 isAboveThre = corr_num >= params.thre_trial; % (ntimes_DV, ntimes_click)
 pixBelowThre = findFirstZeroVec(isAboveThre); % (1, ntimes_click)
-yAboveThre = [pixBelowThre(1), pixBelowThre, pixBelowThre(end)]; % (1, ntimes_click+2)
 %% Plot the whole matrix
 
 
@@ -81,6 +79,7 @@ idx_aft = find(time_clicks >= 0);
 
 
 
+% every curve ends at the same DV time: the latest of those per-click-time cutoffs
 pixBelowThre = ones(size(pixBelowThre))*max(pixBelowThre);
 % maximum length of all the curves
 maxLength = max(pixBelowThre - (1:length(time_clicks)));
