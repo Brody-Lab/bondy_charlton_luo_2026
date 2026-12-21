@@ -37,6 +37,9 @@ $RECYCLE.BIN/
 # temporary files
 ~$*
 
+# data files
+/data/raw
+
 # End of https://www.gitignore.io/api/windows
 # --- public-release hygiene ---
 .DS_Store
