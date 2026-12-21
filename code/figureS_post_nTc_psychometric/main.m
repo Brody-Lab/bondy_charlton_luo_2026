@@ -115,6 +115,10 @@ for i = 1:height(T)
     end
 end
 
+sprintf('%s: nTc: N = %i trials; mock-nTc: N = %i trials', ...
+        nTc_type, ...
+        sum(~isnan(T.post_nTc_residual)), ...
+        sum(~isnan(T.post_surrogate_residual)))
 %
 %---Residual psychometrics and logistic slopes---%
 
