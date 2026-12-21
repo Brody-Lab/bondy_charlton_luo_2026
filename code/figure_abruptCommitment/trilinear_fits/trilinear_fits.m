@@ -40,27 +40,11 @@ N        = size(output(1).col_mean, 1);
 t_fine   = linspace(min(t), max(t), 400);
 
 % ----- fit every (region, resample) -----------------------------------
-tl_all_fits      = nan(nRegions, N, numel(t_fine));
 trilinear_params = nan(nRegions, N, 6);       % [m1 m2 m3 x1 x2 y0]
 tl_means = repmat(Trilinear, 1, nRegions);    % one trilinear fit per region,
                                               % fit to the across-resample mean
 for reg = 1:nRegions
-    data    = output(reg).col_mean;
-    tl_mean = Trilinear.fit(t, mean(data, 1));
-    tl_means(reg) = tl_mean;
-    mp      = tl_mean.asVector();             % [m1 m2 m3 x1 x2 y0]
-
-    fits_r   = nan(N, numel(t_fine));
-    params_r = nan(N, 6);
-    parfor i = 1:N
-        tl = Trilinear.fit(t, data(i, :), ...
-            'm10', mp(1), 'm20', mp(2), 'm30', mp(3), ...
-            'x10', mp(4), 'x20', mp(5), 'y00', mp(6));
-        params_r(i, :) = tl.asVector();
-        fits_r  (i, :) = tl.evaluate(t_fine);
-    end
-    tl_all_fits     (reg, :, :) = fits_r;
-    trilinear_params(reg, :, :) = params_r;
+    [trilinear_params(reg, :, :), tl_means(reg)] = fitTrilinear(t, output(reg).col_mean);
 end
 
 % ----- plot ------------------------------------------------------------
@@ -79,10 +63,10 @@ for reg = 1:nRegions
     % Region 1 at the top: largest offset for smallest region index.
     offset = (nRegions - reg) * y_offset_step;
 
-    % Data: shaded CI band + mean line, both in the region color, shifted.
+    % Data: mean +/- 1 s.d. band + mean line, both in the region color, shifted.
     y_data = mean(output(reg).col_mean, 1) + offset;
-    lo     = output(reg).col_mean_lower(:)' + offset;
-    hi     = output(reg).col_mean_upper(:)' + offset;
+    lo     = y_data - std(output(reg).col_mean, 0, 1);
+    hi     = y_data + std(output(reg).col_mean, 0, 1);
     fill([t, fliplr(t)], [lo, fliplr(hi)], c, ...
          'EdgeColor', 'none', 'FaceAlpha', 0.3);
     plot(t, y_data, '-', 'Color', c, 'LineWidth', 1.5);

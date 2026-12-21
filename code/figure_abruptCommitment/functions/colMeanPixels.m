@@ -36,13 +36,6 @@ if isempty(idx_above)
     return
 end
 
-% first_idx = idx_above(find(diff(idx_above)~=1, 1, 'last') + 1);
-% if isempty(first_idx)
-%     first_idx = idx_above(1);
-% end
-% % index of diagonal chosen to compute column mean in unit of 1
-% idx_chosen = first_idx:idx_above(end);
-
 % id idx_above: (1,n), then d: (1, n-1) insert boards in between
 d = diff(idx_above);
 % is_break: (1, n+1) insert boards in between and at ends

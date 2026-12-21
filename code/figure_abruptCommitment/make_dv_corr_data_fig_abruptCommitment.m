@@ -1,24 +1,10 @@
-path = ["A324_2023_07_19a";
-    "A324_2023_07_20";
-    "A324_2023_07_21";
-    "A324_2023_07_22";
-    "A324_2023_07_23";
-    "A324_2023_07_24";
-    "A324_2023_07_25";
-    "A327_2023_08_31";
-    "A327_2023_09_01";
-    "A327_2023_09_02";
-    "A327_2023_09_03";
-    "A327_2023_09_04";
-    "A327_2023_09_08";
-    "C211_2023_12_14";
-    "C211_2023_12_17";
-    "C211_2023_12_18";
-    "C211_2023_12_19";
-    "C211_2023_12_30";
-    "C211_2023_12_31"];
+% Click-DV correlation analysis for each brain region (data for Fig 7j-m).
+% Makes `output` (one entry per region, see clickDVCorr) and `regions`;
+% trilinear_fits.m and dv_corr_plots.m use them.
+addpath(fullfile(fileparts(mfilename('fullpath')),'functions'));
+[params, path] = dvCorrSettings;
 
-clear data
+clear data output
 % D:\DVs_latest is a local copy of the cluster DV run 2026_03_19_10_15_00:
 %   /jukebox/brody/abondy/UberPhys/DVs/2026_03_19_10_15_00/<session>_DVs.mat
 % (made with DV.calculate_dvs_batch, UberPhys repo, with 'by_hemisphere',false,'causal',true,'frozen',false).
@@ -26,243 +12,17 @@ for i=1:numel(path)
     data{i} = load("D:\DVs_latest\" + path(i) + "_DVs.mat");
 end
 
-% lags (diagonals of the click-DV correlation matrix) included in the column means (Fig 7k-m):
-%   'manuscript': selected on click times before nTc (the version in the Cell manuscript)
-%   'union':      selected before nTc and, separately, after nTc; the union of the two
-%   'union_cv':   'union' with 5-fold cross-validation: lags selected on the training
-%                 folds, column means computed from the held-out trials
+% lags included in the column means (Fig 7k-m): 'manuscript', 'union' or 'union_cv' (see clickDVCorr)
 if ~exist('lagMode','var')
     lagMode = 'union_cv';
 end
 
+% each region's DV, aligned to the nTc from all the other regions
 regions = DV.get_brain_regions;
+params.nTc_source = 'loo';
 r=0;
 for region = regions
-r=r+1;
-params.region_i = region;
-params.subtract_aft = 0; % 0: subtract before; 1: subtract after;
-% time relative to nTc
-params.thre_clicks_bef = -0.4;
-params.thre_clicks_aft = 0.3;
-params.thre_DV_bef = -0.4;
-params.thre_DV_aft = 0.6;
-params.offset=0;
-params.nboot=300;
-params.thre_trial = 1200; % sets only where the curves in Fig 7j (top) end; the column means (Fig 7k-m) use no trial threshold
-params.nfold = 5; % cross-validation folds ('union_cv')
-params.cv_seed = 101; % random seed for the fold assignment ('union_cv')
-
-[delta_clicks_aligned,DV_aligned,sess_idx,gamma] = process_data(data,path,params);
-
-% time aligned
-time_clicks = round(params.thre_clicks_bef:0.05:params.thre_clicks_aft,3)+params.offset;
-time_DV = round(params.thre_DV_bef:0.05:params.thre_DV_aft,3)+params.offset;
-%% The whole correlation matrix
-% Compute the correlation matrix and trial numbers
-[corr_mat, corr_num] = corrMatrix(delta_clicks_aligned, DV_aligned);
-% For each click time, the first DV time with fewer than params.thre_trial trials
-
-isAboveThre = corr_num >= params.thre_trial; % (ntimes_DV, ntimes_click)
-pixBelowThre = findFirstZeroVec(isAboveThre); % (1, ntimes_click)
-%% Plot the whole matrix
-
-
-col_before_idx = find(time_clicks < 0);
-% lags (diagonals) in the column mean, selected on all trials ('union_cv' selects them per fold below)
-[pixel_idx, noiseFloor] = selectLags(corr_mat, delta_clicks_aligned, DV_aligned, time_clicks, time_DV, ~strcmp(lagMode,'manuscript'));
-%pixel_idx = pixel_idx(pixel_idx>-0.3);
-
-%% Stimulus response curve
-
-idx_bef = find(time_clicks < 0);
-idx_aft = find(time_clicks >= 0);
-
-
-
-% every curve ends at the same DV time: the latest of those per-click-time cutoffs
-pixBelowThre = ones(size(pixBelowThre))*max(pixBelowThre);
-% maximum length of all the curves
-maxLength = max(pixBelowThre - (1:length(time_clicks)));
-% plot each curve
-src_times = 0:0.05:0.05*maxLength;
-src = NaN(numel(src_times),length(time_clicks));
-for j = 1:length(time_clicks)
-    endPixel = pixBelowThre(j)-1;
-    src(1:(endPixel-j+1),j) = corr_mat(j:endPixel,j);
-end
-output(r).src=src;
-output(r).src_times=src_times;
-output(r).dv_times = time_DV;
-output(r).click_times = time_clicks;
-
-% Column mean at each click time, for each hierarchical bootstrap resample
-if strcmp(lagMode, 'union_cv')
-    [col_mean, output(r).fold_lags] = cvColMean(delta_clicks_aligned, DV_aligned, sess_idx, gamma, time_clicks, time_DV, params);
-else
-    rng(1);
-    idx = hierarchical_bootstrp_samples(params.nboot,sess_idx);
-    col_mean = NaN(params.nboot, numel(time_clicks));
-    for i=1:params.nboot
-        col_mean(i,:) = colMean(delta_clicks_aligned(idx(:,i),:), DV_aligned(idx(:,i),:), time_clicks, time_DV, pixel_idx);
-    end
-end
-output(r).lagMode = lagMode;
-output(r).col_mean = col_mean;
-output(r).col_mean_lower = mean(output(r).col_mean) - std(output(r).col_mean);
-output(r).col_mean_upper = mean(output(r).col_mean) + std(output(r).col_mean);
-output(r).corr_mat = corr_mat;
-output(r).corr_num = corr_num;
-output(r).noiseFloor = noiseFloor;
-output(r).sig_diags = pixel_idx; % lags from all trials; 'union_cv' uses output(r).fold_lags instead
-
-
-
-% sig_diags=ismember(round((  output(r).click_times - output(r).dv_times'),4),round(output(r).sig_diags,4));
-% before_ntc = repmat(output(r).click_times<0,[numel(output(r).dv_times),1]);
-% good_pixel = outputri).corr_num>params.thre_trial;
-
-
-
-end
-
-
-%%
-function row_idx = findFirstZeroVec(isInclude)
-    [m, n] = size(isInclude);
-    
-    [rows, cols] = meshgrid(1:m, 1:n);
-    mask = (rows' >= cols') & (isInclude == 0);
-    
-    row_idx = linspace(m, m, n);
-    for j = 1:n
-        first = find(mask(:,j), 1, 'first');
-        if ~isempty(first)
-            row_idx(j) = first;
-        end
-    end
-end
-
-
-function [delta_clicks_aligned,DV_aligned,sess_idx,gamma_all] = process_data(data,path,params)
-
-session = repmat(struct(),length(path),1);
-for i = 1:length(path)
-
-    r = data{i};
-    % DV: (ntrials, ntimes)
-    region_idx = find([r.res{1,1}.region]==params.region_i);
-    if isempty(region_idx)
-        continue
-    end
-    DV = r.res{1,1}(region_idx).log_odds_same_lambda; % M1
-    % time points of DV
-    time_DV = r.res{1,1}(region_idx).bin_params.time_s;
-    % gamma: (ntrials,1)
-    gamma = r.res{1,1}(1).Trials.gamma;
-    % first click: (ntrials, 1)
-    first_click = r.res{1,1}(1).Trials.stateTimes.first_click;
-    % clicks off: (ntrials,1)
-    clicks_off = r.res{1,1}(1).Trials.stateTimes.clicks_off;
-    % nTc: (ntrials, 1)
-    n = load("C:\github\UberPhys\kaiyue\nTc_Loo_0314\" + path(i) + ".mat");
-    region_idx = find([n.nTc_Loo.region]==params.region_i);
-    if isempty(region_idx)
-        disp(['region does not match in session ', num2str(i)]);
-    end
-    nTc = n.nTc_Loo(region_idx).nTc+params.offset;
-    % choice: (ntrials, 1)
-    choice = r.res{1,1}(1).Trials.pokedR;
-
-    % delta_clicks: (ntrials, ntimes); bin_centers: (1, ntimes)
-    [delta_clicks, time_DC] = get_binned_delta_clicks(r.res{1,1}(1).Trials, 'interval', [0, 1]);
-
-    % subtract mean
-    switch params.subtract_aft
-        case 0
-            DV_centered = subtractMean(DV, gamma);
-            delta_clicks_centered = subtractMean(delta_clicks, gamma);
-       
-
-            % choose trials with valid nTc
-            trial_idx = find(~isnan(nTc));
-        
-            gamma = gamma(trial_idx,:);
-            nTc = nTc(trial_idx);
-            first_click = first_click(trial_idx);
-            choice = choice(trial_idx,:);
-            DV = DV(trial_idx,:);
-            delta_clicks = delta_clicks(trial_idx,:);
-            DV_centered = DV_centered(trial_idx,:);
-            delta_clicks_centered = delta_clicks_centered(trial_idx,:);
-        case 1
-            % choose trials with valid nTc
-            trial_idx = find(~isnan(nTc));
-        
-            gamma = gamma(trial_idx,:);
-            nTc = nTc(trial_idx);
-            first_click = first_click(trial_idx);
-            choice = choice(trial_idx,:);
-            DV = DV(trial_idx,:);
-            delta_clicks = delta_clicks(trial_idx,:);
-    
-            DV_centered = subtractMean(DV, gamma);
-            delta_clicks_centered = subtractMean(delta_clicks, gamma);
-
-        case 2
-            % choose trials with valid nTc
-            trial_idx = find(~isnan(nTc));
-        
-            gamma = gamma(trial_idx,:);
-            nTc = nTc(trial_idx);
-            first_click = first_click(trial_idx);
-            choice = choice(trial_idx,:);
-            DV = DV(trial_idx,:);
-            delta_clicks = delta_clicks(trial_idx,:);
-    
-            unique_gamma = unique(gamma);
-            DV_centered = zeros(size(DV));
-            delta_clicks_centered = zeros(size(delta_clicks));
-            
-            for j = 1:length(unique_gamma)
-                idx = (gamma == unique_gamma(j));
-                dc = 2 * (exp(unique_gamma(j)) - 1) / (1 + exp(unique_gamma(j)));
-                DV_centered(idx, :) = DV(idx, :) - mean(DV(idx, :), 1, 'omitnan');
-                delta_clicks_centered(idx, :) = delta_clicks(idx, :) - dc;
-            end
-        otherwise
-            disp('Wrong input');
-    end
-
-    % realign data
-    % the whole aligned matrix
-    nTc_fc = nTc - first_click;
-    [DV_all_aligned, time_to_nTc] = realign_data_mom(DV_centered, time_DV, nTc_fc);
-    delta_clicks_all_aligned = realign_data_mom(delta_clicks_centered, time_DC, nTc_fc);
-    time_to_nTc = round(time_to_nTc,3);
-    % Column for delta_clicks
-    clicks_idx = find(time_to_nTc >= params.thre_clicks_bef & time_to_nTc <= params.thre_clicks_aft);
-    session(i).delta_clicks_aligned = delta_clicks_all_aligned(:, clicks_idx);
-    % Column for DV
-    DV_idx = find(time_to_nTc >= params.thre_DV_bef & time_to_nTc <= params.thre_DV_aft);
-    session(i).DV_aligned = DV_all_aligned(:, DV_idx);
-    session(i).gamma = gamma;
-   % session(i).DV_aligned = session(i).DV_aligned ./ nanstd(session(i).DV_aligned);
-   % session(i).DV_aligned = session(i).DV_aligned - nanmean(session(i).DV_aligned);
-   % session(i).delta_clicks_aligned = session(i).delta_clicks_aligned ./ nanstd(session(i).delta_clicks_aligned);
-   % session(i).delta_clicks_aligned = session(i).delta_clicks_aligned - nanmean(session(i).delta_clicks_aligned);
-end
-%%
-DV_aligned = [];
-delta_clicks_aligned = [];
-sess_idx=[];
-gamma_all=[];
-for i = 1:length(path)
-    DV_aligned = [DV_aligned; session(i).DV_aligned];
-    delta_clicks_aligned = [delta_clicks_aligned; session(i).delta_clicks_aligned];
-    n_trials(i) = size(session(i).DV_aligned,1);
-    sess_idx = [sess_idx;ones(n_trials(i),1)*i];
-    gamma_all = [gamma_all; session(i).gamma];
-end
-%%
-
+    r=r+1;
+    params.region_i = region;
+    output(r) = clickDVCorr(data,path,params,lagMode);
 end
