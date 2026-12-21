@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="370.417mm" height="66.3222mm"
+ viewBox="0 0 1050 188"
+ xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  version="1.2" baseProfile="tiny">
+<title>Qt SVG Document</title>
+<desc>MATLAB, The MathWorks, Inc. Version 25.2.0.3055257 R2025b Update 2</desc>
+<defs>
+</defs>
+<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family=".AppleSystemUIFont" font-size="13" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M0,0 L2101,0 L2101,376 L0,376 L0,0"/>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,138,188.63)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >time from first click (s)</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="300,281 602,281 " />
+<polyline fill="none" vector-effect="none" points="300,290.06 300,281 " />
+<polyline fill="none" vector-effect="none" points="602,290.06 602,281 " />
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,145,167.13)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >0</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,296,167.13)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >1</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0,-0.5,0.5,0,122.37,110)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >spikes/s</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="300,281 300,29 " />
+<polyline fill="none" vector-effect="none" points="290.94,281 300,281 " />
+<polyline fill="none" vector-effect="none" points="290.94,29 300,29 " />
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,129.87,146.75)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >0</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,129.87,20.75)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >6</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="300,281 602,281 " />
+</g>
+
+<g fill="#00aeef" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M3.0302e+06,302537 L3.0302e+06,2.05776e+06 L3.0604e+06,1.99492e+06 L3.0906e+06,2.05984e+06 L3.1208e+06,1.96441e+06 L3.151e+06,1.90348e+06 L3.1812e+06,1.93737e+06 L3.2114e+06,1.93375e+06 L3.2416e+06,1.86902e+06 L3.2718e+06,1.88823e+06 L3.302e+06,1.96302e+06 L3.3322e+06,1.97716e+06 L3.3624e+06,1.92192e+06 L3.3926e+06,1.94901e+06 L3.4228e+06,1.96119e+06 L3.453e+06,1.95909e+06 L3.4832e+06,1.97711e+06 L3.5134e+06,2.00614e+06 L3.5436e+06,2.02507e+06 L3.5738e+06,2.06335e+06 L3.604e+06,2.07785e+06 L3.6342e+06,2.07124e+06 L3.6644e+06,2.0646e+06 L3.6946e+06,2.03643e+06 L3.7248e+06,2.0393e+06 L3.755e+06,2.0464e+06 L3.7852e+06,2.03961e+06 L3.8154e+06,2.05467e+06 L3.8456e+06,2.07012e+06 L3.8758e+06,2.10155e+06 L3.906e+06,2.10729e+06 L3.9362e+06,2.11388e+06 L3.9664e+06,2.1129e+06 L3.9966e+06,2.11942e+06 L4.0268e+06,2.12659e+06 L4.057e+06,2.14398e+06 L4.0872e+06,2.1223e+06 L4.1174e+06,2.12331e+06 L4.1476e+06,2.12337e+06 L4.1778e+06,2.13735e+06 L4.208e+06,2.15851e+06 L4.2382e+06,2.14249e+06 L4.2684e+06,2.18873e+06 L4.2986e+06,2.23008e+06 L4.3288e+06,2.24257e+06 L4.359e+06,2.27672e+06 L4.3892e+06,2.28373e+06 L4.4194e+06,2.28998e+06 L4.4496e+06,2.30832e+06 L4.4798e+06,2.316e+06 L4.51e+06,2.34074e+06 L4.5402e+06,2.31517e+06 L4.5704e+06,2.36266e+06 L4.6006e+06,2.33127e+06 L4.6308e+06,2.33287e+06 L4.661e+06,2.33268e+06 L4.6912e+06,2.32615e+06 L4.7214e+06,2.38058e+06 L4.7516e+06,2.38046e+06 L4.7818e+06,2.36938e+06 L4.812e+06,2.40877e+06 L4.8422e+06,2.4121e+06 L4.8724e+06,2.40541e+06 L4.9026e+06,2.40719e+06 L4.9328e+06,2.38754e+06 L4.963e+06,2.3652e+06 L4.9932e+06,2.38468e+06 L5.0234e+06,2.36082e+06 L5.0536e+06,2.30731e+06 L5.0838e+06,2.32418e+06 L5.114e+06,2.26802e+06 L5.1442e+06,2.25019e+06 L5.1744e+06,2.28677e+06 L5.2046e+06,2.28708e+06 L5.2348e+06,2.26677e+06 L5.265e+06,2.25309e+06 L5.2952e+06,2.21755e+06 L5.3254e+06,2.19311e+06 L5.3556e+06,2.18176e+06 L5.3858e+06,2.1166e+06 L5.416e+06,2.18955e+06 L5.4462e+06,2.19227e+06 L5.4764e+06,2.19113e+06 L5.5066e+06,2.16377e+06 L5.5368e+06,2.18728e+06 L5.567e+06,2.10186e+06 L5.5972e+06,2.19768e+06 L5.6274e+06,2.17209e+06 L5.6576e+06,2.19395e+06 L5.6878e+06,2.18513e+06 L5.718e+06,2.1547e+06 L5.7482e+06,2.11616e+06 L5.7784e+06,2.13448e+06 L5.8086e+06,2.12133e+06 L5.8388e+06,2.11671e+06 L5.869e+06,1.9852e+06 L5.8992e+06,2.00758e+06 L5.9294e+06,1.98395e+06 L5.9596e+06,1.96266e+06 L5.9898e+06,1.99168e+06 L6.02e+06,1.97219e+06 L6.02e+06,1.09829e+06 L5.9898e+06,1.07039e+06 L5.9596e+06,1.10388e+06 L5.9294e+06,1.139e+06 L5.8992e+06,1.18808e+06 L5.869e+06,1.12059e+06 L5.8388e+06,1.44558e+06 L5.8086e+06,1.48528e+06 L5.7784e+06,1.4665e+06 L5.7482e+06,1.51748e+06 L5.718e+06,1.5769e+06 L5.6878e+06,1.65672e+06 L5.6576e+06,1.69414e+06 L5.6274e+06,1.63764e+06 L5.5972e+06,1.6842e+06 L5.567e+06,1.58352e+06 L5.5368e+06,1.67181e+06 L5.5066e+06,1.73542e+06 L5.4764e+06,1.73496e+06 L5.4462e+06,1.76566e+06 L5.416e+06,1.75144e+06 L5.3858e+06,1.63803e+06 L5.3556e+06,1.71921e+06 L5.3254e+06,1.765e+06 L5.2952e+06,1.78827e+06 L5.265e+06,1.8554e+06 L5.2348e+06,1.86249e+06 L5.2046e+06,1.85801e+06 L5.1744e+06,1.86907e+06 L5.1442e+06,1.82428e+06 L5.114e+06,1.90065e+06 L5.0838e+06,1.95955e+06 L5.0536e+06,1.91209e+06 L5.0234e+06,1.98865e+06 L4.9932e+06,2.05416e+06 L4.963e+06,2.01094e+06 L4.9328e+06,2.05794e+06 L4.9026e+06,2.07219e+06 L4.8724e+06,2.07681e+06 L4.8422e+06,2.08736e+06 L4.812e+06,2.09221e+06 L4.7818e+06,2.07425e+06 L4.7516e+06,2.07311e+06 L4.7214e+06,2.05309e+06 L4.6912e+06,2.0025e+06 L4.661e+06,1.99374e+06 L4.6308e+06,2.00555e+06 L4.6006e+06,2.03106e+06 L4.5704e+06,2.06993e+06 L4.5402e+06,2.01546e+06 L4.51e+06,2.07139e+06 L4.4798e+06,2.04092e+06 L4.4496e+06,2.02106e+06 L4.4194e+06,2.00102e+06 L4.3892e+06,1.97534e+06 L4.359e+06,1.97028e+06 L4.3288e+06,1.93164e+06 L4.2986e+06,1.91902e+06 L4.2684e+06,1.86643e+06 L4.2382e+06,1.79932e+06 L4.208e+06,1.82256e+06 L4.1778e+06,1.81565e+06 L4.1476e+06,1.80433e+06 L4.1174e+06,1.78699e+06 L4.0872e+06,1.80017e+06 L4.057e+06,1.83375e+06 L4.0268e+06,1.79818e+06 L3.9966e+06,1.7886e+06 L3.9664e+06,1.8035e+06 L3.9362e+06,1.79326e+06 L3.906e+06,1.77402e+06 L3.8758e+06,1.7567e+06 L3.8456e+06,1.74742e+06 L3.8154e+06,1.7267e+06 L3.7852e+06,1.70031e+06 L3.755e+06,1.72049e+06 L3.7248e+06,1.68857e+06 L3.6946e+06,1.68521e+06 L3.6644e+06,1.70855e+06 L3.6342e+06,1.73016e+06 L3.604e+06,1.72901e+06 L3.5738e+06,1.71388e+06 L3.5436e+06,1.68668e+06 L3.5134e+06,1.64846e+06 L3.4832e+06,1.58917e+06 L3.453e+06,1.56927e+06 L3.4228e+06,1.57438e+06 L3.3926e+06,1.52162e+06 L3.3624e+06,1.48792e+06 L3.3322e+06,1.49371e+06 L3.302e+06,1.51174e+06 L3.2718e+06,1.39874e+06 L3.2416e+06,1.32158e+06 L3.2114e+06,1.3602e+06 L3.1812e+06,1.35954e+06 L3.151e+06,1.2479e+06 L3.1208e+06,1.19089e+06 L3.0906e+06,1.18307e+06 L3.0604e+06,868123 L3.0302e+06,302537"/>
+</g>
+
+<g fill="none" stroke="#00aeef" stroke-opacity="1" stroke-width="4" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="303.02,172.946 306.04,164.012 309.06,159.746 312.08,158.013 315.1,156.209 318.12,155.79 321.14,156.464 324.16,157.333 327.18,159.992 330.2,162.576 333.22,164.994 336.24,167.409 339.26,169.886 342.28,171.72 345.3,174.284 348.32,175.143 351.34,176.204 354.36,176.983 357.38,177.03 360.4,177.889 363.42,178.261 366.44,177.938 369.46,177.792 372.48,177.838 375.5,177.61 378.52,177.101 381.54,176.42 384.56,175.865 387.58,175.513 390.6,175.116 393.62,175.36 396.64,175.015 399.66,175.183 402.68,175.584 405.7,176.104 408.72,176.657 411.74,177.282 414.76,178.507 417.78,179.956 420.8,181.023 423.82,182.752 426.84,184.265 429.86,185.546 432.88,187.203 435.9,188.698 438.92,190.257 441.94,191.942 444.96,193.543 447.98,195.029 451,196.706 454.02,198.077 457.04,199.161 460.06,200.415 463.08,201.406 466.1,202.118 469.12,202.957 472.14,203.968 475.16,204.68 478.18,205.303 481.2,205.974 484.22,206.85 487.24,207.594 490.26,207.736 493.28,207.946 496.3,208.481 499.32,208.905 502.34,209.33 505.36,209.546 508.38,209.786 511.4,209.988 514.42,209.968 517.44,210.246 520.46,210.361 523.48,209.747 526.5,209.945 529.52,209.991 532.54,210.133 535.56,209.781 538.58,209.845 541.6,209.651 544.62,209.815 547.64,210.335 550.66,210.538 553.68,210.456 556.7,210.65 559.72,210.655 562.74,210.529 565.76,210.213 568.78,210.429 571.8,210.55 574.82,210.057 577.84,209.805 580.86,210.195 583.88,209.985 586.9,209.7 589.92,209.962 592.94,208.63 595.96,208.053 598.98,208.102 602,208.453 " />
+</g>
+
+<g fill="#8d04af" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M3.0302e+06,815276 L3.0302e+06,2.25591e+06 L3.0604e+06,2.20044e+06 L3.0906e+06,2.03335e+06 L3.1208e+06,1.97859e+06 L3.151e+06,1.96951e+06 L3.1812e+06,1.87232e+06 L3.2114e+06,1.82793e+06 L3.2416e+06,1.70982e+06 L3.2718e+06,1.78452e+06 L3.302e+06,1.73215e+06 L3.3322e+06,1.68857e+06 L3.3624e+06,1.68549e+06 L3.3926e+06,1.66223e+06 L3.4228e+06,1.67993e+06 L3.453e+06,1.68445e+06 L3.4832e+06,1.68988e+06 L3.5134e+06,1.72279e+06 L3.5436e+06,1.68676e+06 L3.5738e+06,1.67658e+06 L3.604e+06,1.63125e+06 L3.6342e+06,1.64235e+06 L3.6644e+06,1.64825e+06 L3.6946e+06,1.59682e+06 L3.7248e+06,1.60046e+06 L3.755e+06,1.52343e+06 L3.7852e+06,1.51035e+06 L3.8154e+06,1.47683e+06 L3.8456e+06,1.47344e+06 L3.8758e+06,1.44786e+06 L3.906e+06,1.40022e+06 L3.9362e+06,1.3556e+06 L3.9664e+06,1.3205e+06 L3.9966e+06,1.27352e+06 L4.0268e+06,1.24427e+06 L4.057e+06,1.20001e+06 L4.0872e+06,1.19561e+06 L4.1174e+06,1.1309e+06 L4.1476e+06,1.10951e+06 L4.1778e+06,1.14581e+06 L4.208e+06,1.10658e+06 L4.2382e+06,1.124e+06 L4.2684e+06,1.16636e+06 L4.2986e+06,1.23159e+06 L4.3288e+06,1.23237e+06 L4.359e+06,1.18852e+06 L4.3892e+06,1.23705e+06 L4.4194e+06,1.26474e+06 L4.4496e+06,1.2449e+06 L4.4798e+06,1.22543e+06 L4.51e+06,1.29827e+06 L4.5402e+06,1.32076e+06 L4.5704e+06,1.34629e+06 L4.6006e+06,1.30274e+06 L4.6308e+06,1.31595e+06 L4.661e+06,1.35491e+06 L4.6912e+06,1.31369e+06 L4.7214e+06,1.29303e+06 L4.7516e+06,1.37067e+06 L4.7818e+06,1.43292e+06 L4.812e+06,1.43076e+06 L4.8422e+06,1.45134e+06 L4.8724e+06,1.4452e+06 L4.9026e+06,1.43034e+06 L4.9328e+06,1.48685e+06 L4.963e+06,1.51468e+06 L4.9932e+06,1.50994e+06 L5.0234e+06,1.5661e+06 L5.0536e+06,1.57678e+06 L5.0838e+06,1.55568e+06 L5.114e+06,1.5635e+06 L5.1442e+06,1.56627e+06 L5.1744e+06,1.59407e+06 L5.2046e+06,1.57572e+06 L5.2348e+06,1.59773e+06 L5.265e+06,1.60958e+06 L5.2952e+06,1.61334e+06 L5.3254e+06,1.61291e+06 L5.3556e+06,1.57601e+06 L5.3858e+06,1.55294e+06 L5.416e+06,1.60483e+06 L5.4462e+06,1.5755e+06 L5.4764e+06,1.59387e+06 L5.5066e+06,1.58624e+06 L5.5368e+06,1.63144e+06 L5.567e+06,1.57485e+06 L5.5972e+06,1.58537e+06 L5.6274e+06,1.6306e+06 L5.6576e+06,1.58469e+06 L5.6878e+06,1.66701e+06 L5.718e+06,1.70806e+06 L5.7482e+06,1.75041e+06 L5.7784e+06,1.90609e+06 L5.8086e+06,1.95991e+06 L5.8388e+06,1.97738e+06 L5.869e+06,2.08223e+06 L5.8992e+06,2.14662e+06 L5.9294e+06,2.07542e+06 L5.9596e+06,2.09649e+06 L5.9898e+06,2.09596e+06 L6.02e+06,2.15873e+06 L6.02e+06,1.50764e+06 L5.9898e+06,1.47189e+06 L5.9596e+06,1.50453e+06 L5.9294e+06,1.50099e+06 L5.8992e+06,1.59278e+06 L5.869e+06,1.50191e+06 L5.8388e+06,1.357e+06 L5.8086e+06,1.36505e+06 L5.7784e+06,1.32047e+06 L5.7482e+06,1.13445e+06 L5.718e+06,1.07023e+06 L5.6878e+06,978922 L5.6576e+06,896303 L5.6274e+06,981783 L5.5972e+06,950602 L5.567e+06,915254 L5.5368e+06,1.01313e+06 L5.5066e+06,959695 L5.4764e+06,1.02536e+06 L5.4462e+06,945618 L5.416e+06,992198 L5.3858e+06,963055 L5.3556e+06,962349 L5.3254e+06,1.02024e+06 L5.2952e+06,1.03222e+06 L5.265e+06,991111 L5.2348e+06,1.02648e+06 L5.2046e+06,947077 L5.1744e+06,922263 L5.1442e+06,915751 L5.114e+06,960703 L5.0838e+06,934197 L5.0536e+06,1.01134e+06 L5.0234e+06,974949 L4.9932e+06,910831 L4.963e+06,875211 L4.9328e+06,880779 L4.9026e+06,815391 L4.8724e+06,806542 L4.8422e+06,870892 L4.812e+06,854654 L4.7818e+06,872200 L4.7516e+06,797573 L4.7214e+06,708201 L4.6912e+06,709346 L4.661e+06,806542 L4.6308e+06,738479 L4.6006e+06,750989 L4.5704e+06,817082 L4.5402e+06,819605 L4.51e+06,753009 L4.4798e+06,703544 L4.4496e+06,684686 L4.4194e+06,745598 L4.3892e+06,700316 L4.359e+06,666245 L4.3288e+06,745527 L4.2986e+06,700872 L4.2684e+06,629473 L4.2382e+06,590234 L4.208e+06,609898 L4.1778e+06,603734 L4.1476e+06,603965 L4.1174e+06,625219 L4.0872e+06,711277 L4.057e+06,721652 L4.0268e+06,795535 L3.9966e+06,828609 L3.9664e+06,922738 L3.9362e+06,915591 L3.906e+06,961241 L3.8758e+06,1.01205e+06 L3.8456e+06,1.04419e+06 L3.8154e+06,1.05731e+06 L3.7852e+06,1.08938e+06 L3.755e+06,1.12136e+06 L3.7248e+06,1.20965e+06 L3.6946e+06,1.2153e+06 L3.6644e+06,1.27662e+06 L3.6342e+06,1.25648e+06 L3.604e+06,1.21307e+06 L3.5738e+06,1.26972e+06 L3.5436e+06,1.26784e+06 L3.5134e+06,1.31714e+06 L3.4832e+06,1.24137e+06 L3.453e+06,1.23488e+06 L3.4228e+06,1.22252e+06 L3.3926e+06,1.16801e+06 L3.3624e+06,1.17074e+06 L3.3322e+06,1.18901e+06 L3.302e+06,1.21298e+06 L3.2718e+06,1.24941e+06 L3.2416e+06,1.12076e+06 L3.2114e+06,1.23538e+06 L3.1812e+06,1.24176e+06 L3.151e+06,1.30207e+06 L3.1208e+06,1.2522e+06 L3.0906e+06,1.25908e+06 L3.0604e+06,1.31401e+06 L3.0302e+06,815276"/>
+</g>
+
+<g fill="none" stroke="#8d04af" stroke-opacity="1" stroke-width="4" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="303.02,173.946 306.04,166.473 309.06,160.332 312.08,156.317 315.1,151.262 318.12,149.605 321.14,149.869 324.16,150.331 327.18,150.984 330.2,152.147 333.22,152.696 336.24,152.461 339.26,152.878 342.28,152.783 345.3,152.424 348.32,151.802 351.34,151.506 354.36,149.828 357.38,148.447 360.4,147.079 363.42,144.861 366.44,142.348 369.46,139.697 372.48,137.171 375.5,134.16 378.52,131.773 381.54,128.828 384.56,126.714 387.58,124.775 390.6,122.422 393.62,120.457 396.64,119.097 399.66,117.809 402.68,116.207 405.7,115.315 408.72,114.256 411.74,114.239 414.76,113.906 417.78,113.689 420.8,113.822 423.82,114.338 426.84,114.896 429.86,115.699 432.88,116.785 435.9,117.05 438.92,117.686 441.94,118.362 444.96,119.57 447.98,120.343 451,120.435 454.02,121.177 457.04,121.931 460.06,123.286 463.08,124.229 466.1,125.393 469.12,126.119 472.14,126.096 475.16,126.602 478.18,127.045 481.2,126.845 484.22,126.825 487.24,126.204 490.26,126.038 493.28,125.899 496.3,126.26 499.32,125.288 502.34,125.025 505.36,124.835 508.38,124.259 511.4,123.268 514.42,122.106 517.44,121.583 520.46,121.245 523.48,120.852 526.5,120.205 529.52,119.9 532.54,119.577 535.56,119.198 538.58,119.104 541.6,118.311 544.62,118.294 547.64,118.041 550.66,117.757 553.68,117.161 556.7,116.431 559.72,115.698 562.74,115.54 565.76,114.419 568.78,113.342 571.8,113.417 574.82,112.433 577.84,112.061 580.86,111.502 583.88,111.202 586.9,109.921 589.92,109.566 592.94,110.107 595.96,110.039 598.98,111.033 602,110.555 " />
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M2.64e+06,430000 L2.64e+06,1.22e+06 L5.9e+06,1.22e+06 L5.9e+06,430000 L2.64e+06,430000"/>
+</g>
+
+<g fill="#8d04af" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M2.70009e+06,505238 L2.70009e+06,776095 L3.30101e+06,776095 L3.30101e+06,505238 L2.70009e+06,505238"/>
+</g>
+
+<g fill="#8d04af" fill-opacity="1" stroke="#8d04af" stroke-opacity="1" stroke-width="4" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="270.009,100.933 330.101,100.933 " />
+</g>
+
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,167.304,37.5333)"
+font-family="Arial" font-size="32" font-weight="400" font-style="normal" 
+>
+<text fill="#212121" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.03125" font-family="Arial" font-size="32" font-weight="400" font-style="normal" 
+ >95% CI observed</text>
+</g>
+
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,167.304,55.9667)"
+font-family="Arial" font-size="32" font-weight="400" font-style="normal" 
+>
+<text fill="#212121" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.03125" font-family="Arial" font-size="32" font-weight="400" font-style="normal" 
+ >predicted</text>
+</g>
+
+<g fill="none" stroke="#212121" stroke-opacity="1" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="32" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M264,122 L264,43 L590,43 L590,122 L264,122"/>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,440,188.1)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ > </text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="735,280 1035,280 " />
+<polyline fill="none" vector-effect="none" points="735,289 735,280 " />
+<polyline fill="none" vector-effect="none" points="1035,289 1035,280 " />
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,362.5,166.6)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >0</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,512.5,166.6)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >1</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0,-0.5,0.5,0,339.9,79.75)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ > </text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="735,280 735,29 " />
+<polyline fill="none" vector-effect="none" points="726,280 735,280 " />
+<polyline fill="none" vector-effect="none" points="726,29 735,29 " />
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,347.4,146.25)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >0</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,347.4,20.75)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >8</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="735,280 1035,280 " />
+</g>
+
+<g fill="#00aeef" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M7.38e+06,926865 L7.38e+06,2.23806e+06 L7.41e+06,2.33195e+06 L7.44e+06,2.39457e+06 L7.47e+06,2.31053e+06 L7.5e+06,2.25936e+06 L7.53e+06,2.28846e+06 L7.56e+06,2.24202e+06 L7.59e+06,2.21232e+06 L7.62e+06,2.19137e+06 L7.65e+06,2.1604e+06 L7.68e+06,2.09385e+06 L7.71e+06,2.05053e+06 L7.74e+06,2.0201e+06 L7.77e+06,1.99061e+06 L7.8e+06,1.94422e+06 L7.83e+06,1.94813e+06 L7.86e+06,1.86758e+06 L7.89e+06,1.77314e+06 L7.92e+06,1.7281e+06 L7.95e+06,1.66922e+06 L7.98e+06,1.64005e+06 L8.01e+06,1.56546e+06 L8.04e+06,1.54338e+06 L8.07e+06,1.51088e+06 L8.1e+06,1.48494e+06 L8.13e+06,1.49434e+06 L8.16e+06,1.4463e+06 L8.19e+06,1.46509e+06 L8.22e+06,1.47053e+06 L8.25e+06,1.47686e+06 L8.28e+06,1.47461e+06 L8.31e+06,1.46884e+06 L8.34e+06,1.5139e+06 L8.37e+06,1.51569e+06 L8.4e+06,1.50772e+06 L8.43e+06,1.51701e+06 L8.46e+06,1.56486e+06 L8.49e+06,1.59461e+06 L8.52e+06,1.59041e+06 L8.55e+06,1.55623e+06 L8.58e+06,1.59306e+06 L8.61e+06,1.61744e+06 L8.64e+06,1.63129e+06 L8.67e+06,1.63343e+06 L8.7e+06,1.66975e+06 L8.73e+06,1.64862e+06 L8.76e+06,1.56818e+06 L8.79e+06,1.5579e+06 L8.82e+06,1.5239e+06 L8.85e+06,1.51914e+06 L8.88e+06,1.51684e+06 L8.91e+06,1.43435e+06 L8.94e+06,1.49995e+06 L8.97e+06,1.47693e+06 L9e+06,1.47023e+06 L9.03e+06,1.45854e+06 L9.06e+06,1.4397e+06 L9.09e+06,1.42658e+06 L9.12e+06,1.39904e+06 L9.15e+06,1.42605e+06 L9.18e+06,1.38938e+06 L9.21e+06,1.37074e+06 L9.24e+06,1.43523e+06 L9.27e+06,1.46076e+06 L9.3e+06,1.44605e+06 L9.33e+06,1.49178e+06 L9.36e+06,1.51568e+06 L9.39e+06,1.57253e+06 L9.42e+06,1.6645e+06 L9.45e+06,1.64735e+06 L9.48e+06,1.64797e+06 L9.51e+06,1.63243e+06 L9.54e+06,1.66533e+06 L9.57e+06,1.69616e+06 L9.6e+06,1.67957e+06 L9.63e+06,1.66858e+06 L9.66e+06,1.67347e+06 L9.69e+06,1.62473e+06 L9.72e+06,1.63589e+06 L9.75e+06,1.5056e+06 L9.78e+06,1.50182e+06 L9.81e+06,1.53513e+06 L9.84e+06,1.53526e+06 L9.87e+06,1.52618e+06 L9.9e+06,1.56499e+06 L9.93e+06,1.60677e+06 L9.96e+06,1.54681e+06 L9.99e+06,1.57542e+06 L1.002e+07,1.52986e+06 L1.005e+07,1.50311e+06 L1.008e+07,1.60789e+06 L1.011e+07,1.56858e+06 L1.014e+07,1.59575e+06 L1.017e+07,1.59748e+06 L1.02e+07,1.5275e+06 L1.023e+07,1.52058e+06 L1.026e+07,1.63025e+06 L1.029e+07,1.57784e+06 L1.032e+07,1.69297e+06 L1.035e+07,1.64752e+06 L1.035e+07,956711 L1.032e+07,1.11858e+06 L1.029e+07,959009 L1.026e+07,1.03229e+06 L1.023e+07,842153 L1.02e+07,912589 L1.017e+07,1.04124e+06 L1.014e+07,1.04615e+06 L1.011e+07,1.03459e+06 L1.008e+07,1.02779e+06 L1.005e+07,940741 L1.002e+07,984858 L9.99e+06,1.04772e+06 L9.96e+06,988537 L9.93e+06,1.07717e+06 L9.9e+06,1.06415e+06 L9.87e+06,1.03761e+06 L9.84e+06,1.03695e+06 L9.81e+06,1.01438e+06 L9.78e+06,991617 L9.75e+06,1.0354e+06 L9.72e+06,1.24349e+06 L9.69e+06,1.22537e+06 L9.66e+06,1.29001e+06 L9.63e+06,1.26915e+06 L9.6e+06,1.29095e+06 L9.57e+06,1.30679e+06 L9.54e+06,1.28325e+06 L9.51e+06,1.22232e+06 L9.48e+06,1.2638e+06 L9.45e+06,1.28737e+06 L9.42e+06,1.29372e+06 L9.39e+06,1.19809e+06 L9.36e+06,1.1184e+06 L9.33e+06,1.09657e+06 L9.3e+06,1.03441e+06 L9.27e+06,1.0697e+06 L9.24e+06,1.03513e+06 L9.21e+06,981524 L9.18e+06,1.00493e+06 L9.15e+06,1.02647e+06 L9.12e+06,1.00119e+06 L9.09e+06,1.02192e+06 L9.06e+06,1.03965e+06 L9.03e+06,1.04594e+06 L9e+06,1.04145e+06 L8.97e+06,1.07615e+06 L8.94e+06,1.08788e+06 L8.91e+06,1.00571e+06 L8.88e+06,1.13402e+06 L8.85e+06,1.13932e+06 L8.82e+06,1.17419e+06 L8.79e+06,1.19106e+06 L8.76e+06,1.23387e+06 L8.73e+06,1.32828e+06 L8.7e+06,1.34454e+06 L8.67e+06,1.29572e+06 L8.64e+06,1.29168e+06 L8.61e+06,1.27506e+06 L8.58e+06,1.24836e+06 L8.55e+06,1.21811e+06 L8.52e+06,1.24689e+06 L8.49e+06,1.22889e+06 L8.46e+06,1.19976e+06 L8.43e+06,1.14055e+06 L8.4e+06,1.118e+06 L8.37e+06,1.11243e+06 L8.34e+06,1.12042e+06 L8.31e+06,1.06488e+06 L8.28e+06,1.10162e+06 L8.25e+06,1.10434e+06 L8.22e+06,1.08824e+06 L8.19e+06,1.07143e+06 L8.16e+06,1.03507e+06 L8.13e+06,1.13944e+06 L8.1e+06,1.10485e+06 L8.07e+06,1.11914e+06 L8.04e+06,1.15718e+06 L8.01e+06,1.18789e+06 L7.98e+06,1.27662e+06 L7.95e+06,1.3129e+06 L7.92e+06,1.3564e+06 L7.89e+06,1.42725e+06 L7.86e+06,1.53883e+06 L7.83e+06,1.62561e+06 L7.8e+06,1.62685e+06 L7.77e+06,1.68751e+06 L7.74e+06,1.72852e+06 L7.71e+06,1.74081e+06 L7.68e+06,1.7653e+06 L7.65e+06,1.82337e+06 L7.62e+06,1.85461e+06 L7.59e+06,1.87017e+06 L7.56e+06,1.86684e+06 L7.53e+06,1.92917e+06 L7.5e+06,1.80962e+06 L7.47e+06,1.79934e+06 L7.44e+06,1.80663e+06 L7.41e+06,1.49039e+06 L7.38e+06,926865"/>
+</g>
+
+<g fill="none" stroke="#00aeef" stroke-opacity="1" stroke-width="4" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="738,141.492 741,155.767 744,164.473 747,169.969 750,173.463 753,174.716 756,176.001 759,174.782 762,172.376 765,169.977 768,166.243 771,163.035 774,159.011 777,155.246 780,151.896 783,147.851 786,144.337 789,141.876 792,138.992 795,136.583 798,134.242 801,133.201 804,132.04 807,131.095 810,130.225 813,129.723 816,129.414 819,129.265 822,129.13 825,129.23 828,129.355 831,129.294 834,129.533 837,129.951 840,130.156 843,130.56 846,130.733 849,130.792 852,130.329 855,130.255 858,130.323 861,129.702 864,129.228 867,128.8 870,128.37 873,128.452 876,128.656 879,129.018 882,128.945 885,129.05 888,129.181 891,128.864 894,128.063 897,128.224 900,128.067 903,128.446 906,128.415 909,127.998 912,127.674 915,128.121 918,128.173 921,127.977 924,128.355 927,128.836 930,128.701 933,128.473 936,128.339 939,128.443 942,128.242 945,127.876 948,128.241 951,128.332 954,129.005 957,128.839 960,128.987 963,129.208 966,129.202 969,129.065 972,128.622 975,129.055 978,129.45 981,129.482 984,130.417 987,130.045 990,130.204 993,129.906 996,129.582 999,129.506 1002,129.633 1005,130.29 1008,130.473 1011,130.53 1014,131.188 1017,130.876 1020,130.999 1023,131.055 1026,130.886 1029,131.355 1032,132.413 1035,131.23 " />
+</g>
+
+<g fill="#8d04af" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M7.38e+06,730409 L7.38e+06,1.97216e+06 L7.41e+06,2.01407e+06 L7.44e+06,1.91696e+06 L7.47e+06,1.81551e+06 L7.5e+06,1.89159e+06 L7.53e+06,1.88026e+06 L7.56e+06,1.83685e+06 L7.59e+06,1.87214e+06 L7.62e+06,1.90197e+06 L7.65e+06,1.83836e+06 L7.68e+06,1.81417e+06 L7.71e+06,1.81398e+06 L7.74e+06,1.69949e+06 L7.77e+06,1.6427e+06 L7.8e+06,1.54349e+06 L7.83e+06,1.53246e+06 L7.86e+06,1.53381e+06 L7.89e+06,1.45752e+06 L7.92e+06,1.39853e+06 L7.95e+06,1.38191e+06 L7.98e+06,1.33012e+06 L8.01e+06,1.34784e+06 L8.04e+06,1.30731e+06 L8.07e+06,1.28911e+06 L8.1e+06,1.28612e+06 L8.13e+06,1.28959e+06 L8.16e+06,1.29856e+06 L8.19e+06,1.30027e+06 L8.22e+06,1.27815e+06 L8.25e+06,1.27849e+06 L8.28e+06,1.25232e+06 L8.31e+06,1.25248e+06 L8.34e+06,1.26007e+06 L8.37e+06,1.26641e+06 L8.4e+06,1.2677e+06 L8.43e+06,1.22764e+06 L8.46e+06,1.19948e+06 L8.49e+06,1.17743e+06 L8.52e+06,1.19413e+06 L8.55e+06,1.19273e+06 L8.58e+06,1.14329e+06 L8.61e+06,1.15616e+06 L8.64e+06,1.13496e+06 L8.67e+06,1.1611e+06 L8.7e+06,1.12898e+06 L8.73e+06,1.13963e+06 L8.76e+06,1.10521e+06 L8.79e+06,1.1226e+06 L8.82e+06,1.16778e+06 L8.85e+06,1.17459e+06 L8.88e+06,1.14292e+06 L8.91e+06,1.12245e+06 L8.94e+06,1.15552e+06 L8.97e+06,1.17359e+06 L9e+06,1.19745e+06 L9.03e+06,1.15052e+06 L9.06e+06,1.20108e+06 L9.09e+06,1.19492e+06 L9.12e+06,1.20754e+06 L9.15e+06,1.18053e+06 L9.18e+06,1.17531e+06 L9.21e+06,1.15705e+06 L9.24e+06,1.13206e+06 L9.27e+06,1.15369e+06 L9.3e+06,1.12719e+06 L9.33e+06,1.13941e+06 L9.36e+06,1.14375e+06 L9.39e+06,1.13019e+06 L9.42e+06,1.1252e+06 L9.45e+06,1.17876e+06 L9.48e+06,1.18081e+06 L9.51e+06,1.21719e+06 L9.54e+06,1.22921e+06 L9.57e+06,1.21506e+06 L9.6e+06,1.21393e+06 L9.63e+06,1.19278e+06 L9.66e+06,1.1601e+06 L9.69e+06,1.20632e+06 L9.72e+06,1.1461e+06 L9.75e+06,1.22637e+06 L9.78e+06,1.20811e+06 L9.81e+06,1.25938e+06 L9.84e+06,1.26794e+06 L9.87e+06,1.20465e+06 L9.9e+06,1.15678e+06 L9.93e+06,1.16092e+06 L9.96e+06,1.1057e+06 L9.99e+06,1.07452e+06 L1.002e+07,1.13106e+06 L1.005e+07,1.17438e+06 L1.008e+07,1.13057e+06 L1.011e+07,1.16057e+06 L1.014e+07,1.16338e+06 L1.017e+07,1.23113e+06 L1.02e+07,1.26055e+06 L1.023e+07,1.28604e+06 L1.026e+07,1.25392e+06 L1.029e+07,1.28689e+06 L1.032e+07,1.22547e+06 L1.035e+07,1.24984e+06 L1.035e+07,416331 L1.032e+07,423096 L1.029e+07,573677 L1.026e+07,588884 L1.023e+07,709591 L1.02e+07,647362 L1.017e+07,599197 L1.014e+07,609476 L1.011e+07,611350 L1.008e+07,604047 L1.005e+07,665087 L1.002e+07,619997 L9.99e+06,552958 L9.96e+06,583311 L9.93e+06,630164 L9.9e+06,685289 L9.87e+06,747889 L9.84e+06,842188 L9.81e+06,795502 L9.78e+06,752484 L9.75e+06,787244 L9.72e+06,723691 L9.69e+06,774056 L9.66e+06,688913 L9.63e+06,734472 L9.6e+06,769444 L9.57e+06,752904 L9.54e+06,753704 L9.51e+06,749627 L9.48e+06,711147 L9.45e+06,699141 L9.42e+06,664610 L9.39e+06,638860 L9.36e+06,672852 L9.33e+06,646075 L9.3e+06,687481 L9.27e+06,756405 L9.24e+06,728012 L9.21e+06,746346 L9.18e+06,799205 L9.15e+06,808613 L9.12e+06,837513 L9.09e+06,799639 L9.06e+06,819422 L9.03e+06,742553 L9e+06,792738 L8.97e+06,790868 L8.94e+06,748705 L8.91e+06,721752 L8.88e+06,754631 L8.85e+06,784824 L8.82e+06,766169 L8.79e+06,722223 L8.76e+06,723189 L8.73e+06,741912 L8.7e+06,731649 L8.67e+06,785138 L8.64e+06,735130 L8.61e+06,761950 L8.58e+06,760861 L8.55e+06,833166 L8.52e+06,832961 L8.49e+06,791084 L8.46e+06,829369 L8.43e+06,861937 L8.4e+06,902594 L8.37e+06,927065 L8.34e+06,903867 L8.31e+06,872586 L8.28e+06,875919 L8.25e+06,898681 L8.22e+06,903883 L8.19e+06,933244 L8.16e+06,936279 L8.13e+06,919321 L8.1e+06,902506 L8.07e+06,889857 L8.04e+06,921989 L8.01e+06,959098 L7.98e+06,955042 L7.95e+06,1.00421e+06 L7.92e+06,1.03853e+06 L7.89e+06,1.09429e+06 L7.86e+06,1.19737e+06 L7.83e+06,1.17708e+06 L7.8e+06,1.1835e+06 L7.77e+06,1.28971e+06 L7.74e+06,1.3643e+06 L7.71e+06,1.47175e+06 L7.68e+06,1.44933e+06 L7.65e+06,1.46767e+06 L7.62e+06,1.52711e+06 L7.59e+06,1.44049e+06 L7.56e+06,1.37362e+06 L7.53e+06,1.39264e+06 L7.5e+06,1.32752e+06 L7.47e+06,1.15767e+06 L7.44e+06,1.16991e+06 L7.41e+06,1.18689e+06 L7.38e+06,730409"/>
+</g>
+
+<g fill="none" stroke="#8d04af" stroke-opacity="1" stroke-width="4" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="738,154.473 741,166.982 744,173.965 747,179.143 750,181.5 753,181.685 756,181.1 759,179.484 762,176.395 765,173.144 768,169.6 771,165.098 774,161.028 777,157.123 780,152.348 783,147.459 786,143.279 789,139.731 792,135.643 795,132.528 798,129.749 801,126.945 804,124.579 807,122.666 810,120.987 813,119.996 816,119.068 819,117.984 822,117.44 825,115.867 828,115.348 831,114.512 834,114.186 837,113.204 840,112.754 843,112.449 846,111.751 849,111.47 852,111.28 855,110.635 858,110.882 861,109.938 864,109.25 867,108.141 870,107.251 873,106.077 876,105.462 879,104.776 882,104.294 885,103.958 888,103.462 891,103.408 894,103.093 897,102.776 900,102.564 903,102.225 906,101.567 909,101.901 912,101.871 915,101.7 918,101.688 921,101.947 924,101.921 927,101.435 930,101.213 933,101.004 936,101.267 939,102.069 942,102.239 945,102.223 948,102.186 951,101.912 954,101.883 957,101.55 960,101.53 963,101.396 966,101.149 969,101.384 972,100.945 975,101.348 978,102.267 981,102.341 984,102.915 987,104.217 990,104.858 993,104.248 996,103.663 999,104.151 1002,104.017 1005,103.604 1008,103.188 1011,103.465 1014,103.478 1017,103.211 1020,102.365 1023,101.999 1026,102.579 1029,103.008 1032,102.481 1035,102.255 " />
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,661,187.8)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ > </text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="1187,280 1467,280 " />
+<polyline fill="none" vector-effect="none" points="1187,288.4 1187,280 " />
+<polyline fill="none" vector-effect="none" points="1467,288.4 1467,280 " />
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,588.5,166.3)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >0</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,728.5,166.3)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >1</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0,-0.5,0.5,0,556.2,79.75)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ > </text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="1187,280 1187,29 " />
+<polyline fill="none" vector-effect="none" points="1178.6,280 1187,280 " />
+<polyline fill="none" vector-effect="none" points="1178.6,29 1187,29 " />
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,573.7,146.25)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >0</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,563.7,20.75)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >20</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="1187,280 1467,280 " />
+</g>
+
+<g fill="#00aeef" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.1898e+07,1.00179e+06 L1.1898e+07,1.86343e+06 L1.1926e+07,1.84484e+06 L1.1954e+07,1.89606e+06 L1.1982e+07,1.89397e+06 L1.201e+07,1.86074e+06 L1.2038e+07,1.83901e+06 L1.2066e+07,1.8457e+06 L1.2094e+07,1.84678e+06 L1.2122e+07,1.86103e+06 L1.215e+07,1.91963e+06 L1.2178e+07,1.91271e+06 L1.2206e+07,1.91596e+06 L1.2234e+07,1.90002e+06 L1.2262e+07,1.90044e+06 L1.229e+07,1.91885e+06 L1.2318e+07,1.93655e+06 L1.2346e+07,1.94448e+06 L1.2374e+07,1.94338e+06 L1.2402e+07,1.94821e+06 L1.243e+07,1.93393e+06 L1.2458e+07,1.90475e+06 L1.2486e+07,1.87411e+06 L1.2514e+07,1.85971e+06 L1.2542e+07,1.8457e+06 L1.257e+07,1.8262e+06 L1.2598e+07,1.81236e+06 L1.2626e+07,1.79235e+06 L1.2654e+07,1.77359e+06 L1.2682e+07,1.76592e+06 L1.271e+07,1.71537e+06 L1.2738e+07,1.7234e+06 L1.2766e+07,1.66996e+06 L1.2794e+07,1.65528e+06 L1.2822e+07,1.64232e+06 L1.285e+07,1.59229e+06 L1.2878e+07,1.57984e+06 L1.2906e+07,1.57281e+06 L1.2934e+07,1.59454e+06 L1.2962e+07,1.59793e+06 L1.299e+07,1.59593e+06 L1.3018e+07,1.59113e+06 L1.3046e+07,1.57857e+06 L1.3074e+07,1.56491e+06 L1.3102e+07,1.58641e+06 L1.313e+07,1.60693e+06 L1.3158e+07,1.62503e+06 L1.3186e+07,1.64677e+06 L1.3214e+07,1.66116e+06 L1.3242e+07,1.68359e+06 L1.327e+07,1.70173e+06 L1.3298e+07,1.73025e+06 L1.3326e+07,1.74691e+06 L1.3354e+07,1.73965e+06 L1.3382e+07,1.75021e+06 L1.341e+07,1.75288e+06 L1.3438e+07,1.7361e+06 L1.3466e+07,1.7301e+06 L1.3494e+07,1.73793e+06 L1.3522e+07,1.71906e+06 L1.355e+07,1.70435e+06 L1.3578e+07,1.677e+06 L1.3606e+07,1.61617e+06 L1.3634e+07,1.58413e+06 L1.3662e+07,1.59927e+06 L1.369e+07,1.6163e+06 L1.3718e+07,1.57551e+06 L1.3746e+07,1.6046e+06 L1.3774e+07,1.51913e+06 L1.3802e+07,1.4838e+06 L1.383e+07,1.41497e+06 L1.3858e+07,1.39445e+06 L1.3886e+07,1.44235e+06 L1.3914e+07,1.41831e+06 L1.3942e+07,1.38753e+06 L1.397e+07,1.32407e+06 L1.3998e+07,1.317e+06 L1.4026e+07,1.35302e+06 L1.4054e+07,1.31275e+06 L1.4082e+07,1.31078e+06 L1.411e+07,1.33302e+06 L1.4138e+07,1.33804e+06 L1.4166e+07,1.36743e+06 L1.4194e+07,1.35716e+06 L1.4222e+07,1.32615e+06 L1.425e+07,1.29436e+06 L1.4278e+07,1.28074e+06 L1.4306e+07,1.29667e+06 L1.4334e+07,1.27367e+06 L1.4362e+07,1.28053e+06 L1.439e+07,1.21825e+06 L1.4418e+07,1.23441e+06 L1.4446e+07,1.17545e+06 L1.4474e+07,1.23905e+06 L1.4502e+07,1.24043e+06 L1.453e+07,1.22853e+06 L1.4558e+07,1.27959e+06 L1.4586e+07,1.32341e+06 L1.4614e+07,1.33733e+06 L1.4642e+07,1.37678e+06 L1.467e+07,1.37214e+06 L1.467e+07,853280 L1.4642e+07,863354 L1.4614e+07,869937 L1.4586e+07,859942 L1.4558e+07,828044 L1.453e+07,793614 L1.4502e+07,841706 L1.4474e+07,833167 L1.4446e+07,757880 L1.4418e+07,879291 L1.439e+07,829289 L1.4362e+07,901139 L1.4334e+07,906556 L1.4306e+07,935092 L1.4278e+07,923691 L1.425e+07,989312 L1.4222e+07,1.00501e+06 L1.4194e+07,1.05588e+06 L1.4166e+07,1.05289e+06 L1.4138e+07,1.02761e+06 L1.411e+07,1.04093e+06 L1.4082e+07,1.00374e+06 L1.4054e+07,1.00248e+06 L1.4026e+07,1.03775e+06 L1.3998e+07,1.03158e+06 L1.397e+07,1.03308e+06 L1.3942e+07,1.10987e+06 L1.3914e+07,1.14444e+06 L1.3886e+07,1.18183e+06 L1.3858e+07,1.12936e+06 L1.383e+07,1.14605e+06 L1.3802e+07,1.21059e+06 L1.3774e+07,1.25423e+06 L1.3746e+07,1.34191e+06 L1.3718e+07,1.34903e+06 L1.369e+07,1.37383e+06 L1.3662e+07,1.35796e+06 L1.3634e+07,1.34122e+06 L1.3606e+07,1.37009e+06 L1.3578e+07,1.42477e+06 L1.355e+07,1.4547e+06 L1.3522e+07,1.48282e+06 L1.3494e+07,1.50919e+06 L1.3466e+07,1.49616e+06 L1.3438e+07,1.50326e+06 L1.341e+07,1.50827e+06 L1.3382e+07,1.5229e+06 L1.3354e+07,1.51168e+06 L1.3326e+07,1.52537e+06 L1.3298e+07,1.49746e+06 L1.327e+07,1.48491e+06 L1.3242e+07,1.46152e+06 L1.3214e+07,1.43828e+06 L1.3186e+07,1.42339e+06 L1.3158e+07,1.42271e+06 L1.313e+07,1.38397e+06 L1.3102e+07,1.36676e+06 L1.3074e+07,1.34423e+06 L1.3046e+07,1.34825e+06 L1.3018e+07,1.36225e+06 L1.299e+07,1.37933e+06 L1.2962e+07,1.36408e+06 L1.2934e+07,1.34419e+06 L1.2906e+07,1.34473e+06 L1.2878e+07,1.34008e+06 L1.285e+07,1.34901e+06 L1.2822e+07,1.3951e+06 L1.2794e+07,1.39828e+06 L1.2766e+07,1.43191e+06 L1.2738e+07,1.49705e+06 L1.271e+07,1.49877e+06 L1.2682e+07,1.54683e+06 L1.2654e+07,1.57291e+06 L1.2626e+07,1.59214e+06 L1.2598e+07,1.61856e+06 L1.257e+07,1.64501e+06 L1.2542e+07,1.65713e+06 L1.2514e+07,1.67558e+06 L1.2486e+07,1.6963e+06 L1.2458e+07,1.72573e+06 L1.243e+07,1.75467e+06 L1.2402e+07,1.7763e+06 L1.2374e+07,1.76715e+06 L1.2346e+07,1.77066e+06 L1.2318e+07,1.76876e+06 L1.229e+07,1.7404e+06 L1.2262e+07,1.70134e+06 L1.2234e+07,1.70452e+06 L1.2206e+07,1.71683e+06 L1.2178e+07,1.70422e+06 L1.215e+07,1.69788e+06 L1.2122e+07,1.63931e+06 L1.2094e+07,1.60369e+06 L1.2066e+07,1.56785e+06 L1.2038e+07,1.55104e+06 L1.201e+07,1.5267e+06 L1.1982e+07,1.5286e+06 L1.1954e+07,1.46506e+06 L1.1926e+07,1.24061e+06 L1.1898e+07,1.00179e+06"/>
+</g>
+
+<g fill="none" stroke="#00aeef" stroke-opacity="1" stroke-width="4" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="1189.8,173.188 1192.6,166.459 1195.4,163.788 1198.2,162.07 1201,162.148 1203.8,163.945 1206.6,166.715 1209.4,169.397 1212.2,171.723 1215,174.168 1217.8,176.071 1220.6,177.308 1223.4,178.527 1226.2,179.401 1229,180.028 1231.8,180.545 1234.6,180.954 1237.4,180.806 1240.2,180.164 1243,179.496 1245.8,178.159 1248.6,176.783 1251.4,175.005 1254.2,172.944 1257,171.077 1259.8,169.279 1262.6,167.264 1265.4,165.241 1268.2,163.639 1271,161.964 1273.8,160.42 1276.6,158.707 1279.4,156.984 1282.2,155.695 1285,154.922 1287.8,154.333 1290.6,153.665 1293.4,153.053 1296.2,152.949 1299,152.9 1301.8,152.837 1304.6,152.772 1307.4,152.83 1310.2,152.683 1313,153.02 1315.8,152.799 1318.6,152.585 1321.4,152.773 1324.2,152.412 1327,152.176 1329.8,151.817 1332.6,151.374 1335.4,150.94 1338.2,150.171 1341,149.063 1343.8,148.14 1346.6,147.274 1349.4,146.179 1352.2,145.048 1355,143.571 1357.8,142.328 1360.6,141.123 1363.4,139.679 1366.2,138.207 1369,136.771 1371.8,135.301 1374.6,133.818 1377.4,132.405 1380.2,131.044 1383,129.345 1385.8,127.692 1388.6,126.119 1391.4,124.563 1394.2,122.869 1397,121.306 1399.8,119.597 1402.6,117.962 1405.4,116.139 1408.2,114.844 1411,113.688 1413.8,111.788 1416.6,110.416 1419.4,109.021 1422.2,107.561 1425,106.305 1427.8,105.293 1430.6,104.046 1433.4,102.794 1436.2,101.751 1439,101.059 1441.8,99.6807 1444.6,98.6578 1447.4,97.9965 1450.2,97.6298 1453,96.8901 1455.8,96.1819 1458.6,96.1285 1461.4,95.6958 1464.2,95.1593 1467,95.4242 " />
+</g>
+
+<g fill="#8d04af" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.1898e+07,945646 L1.1898e+07,1.8066e+06 L1.1926e+07,1.84007e+06 L1.1954e+07,1.84004e+06 L1.1982e+07,1.81707e+06 L1.201e+07,1.78721e+06 L1.2038e+07,1.80377e+06 L1.2066e+07,1.80685e+06 L1.2094e+07,1.83619e+06 L1.2122e+07,1.86902e+06 L1.215e+07,1.90616e+06 L1.2178e+07,1.91919e+06 L1.2206e+07,1.93291e+06 L1.2234e+07,1.92467e+06 L1.2262e+07,1.94522e+06 L1.229e+07,1.96539e+06 L1.2318e+07,1.97011e+06 L1.2346e+07,1.99126e+06 L1.2374e+07,2.01809e+06 L1.2402e+07,2.01737e+06 L1.243e+07,2.04592e+06 L1.2458e+07,2.05287e+06 L1.2486e+07,2.06481e+06 L1.2514e+07,2.04001e+06 L1.2542e+07,2.02801e+06 L1.257e+07,2.05449e+06 L1.2598e+07,2.0382e+06 L1.2626e+07,2.00328e+06 L1.2654e+07,2.00992e+06 L1.2682e+07,2.00337e+06 L1.271e+07,2.00237e+06 L1.2738e+07,1.99701e+06 L1.2766e+07,1.95946e+06 L1.2794e+07,1.9632e+06 L1.2822e+07,1.98654e+06 L1.285e+07,1.97353e+06 L1.2878e+07,1.97587e+06 L1.2906e+07,1.98352e+06 L1.2934e+07,1.97273e+06 L1.2962e+07,1.9669e+06 L1.299e+07,1.99761e+06 L1.3018e+07,2.0059e+06 L1.3046e+07,2.01481e+06 L1.3074e+07,2.01547e+06 L1.3102e+07,2.02255e+06 L1.313e+07,2.0481e+06 L1.3158e+07,2.04036e+06 L1.3186e+07,2.08014e+06 L1.3214e+07,2.09526e+06 L1.3242e+07,2.09638e+06 L1.327e+07,2.08041e+06 L1.3298e+07,2.10534e+06 L1.3326e+07,2.1221e+06 L1.3354e+07,2.1343e+06 L1.3382e+07,2.13914e+06 L1.341e+07,2.14006e+06 L1.3438e+07,2.12011e+06 L1.3466e+07,2.11366e+06 L1.3494e+07,2.13786e+06 L1.3522e+07,2.12948e+06 L1.355e+07,2.12962e+06 L1.3578e+07,2.11301e+06 L1.3606e+07,2.08731e+06 L1.3634e+07,2.09307e+06 L1.3662e+07,2.09164e+06 L1.369e+07,2.07925e+06 L1.3718e+07,2.06975e+06 L1.3746e+07,2.03071e+06 L1.3774e+07,2.03403e+06 L1.3802e+07,2.05505e+06 L1.383e+07,2.03032e+06 L1.3858e+07,2.04211e+06 L1.3886e+07,2.0112e+06 L1.3914e+07,1.9726e+06 L1.3942e+07,1.92825e+06 L1.397e+07,1.93705e+06 L1.3998e+07,1.92431e+06 L1.4026e+07,1.91221e+06 L1.4054e+07,1.91612e+06 L1.4082e+07,1.92314e+06 L1.411e+07,1.92216e+06 L1.4138e+07,1.91682e+06 L1.4166e+07,1.90459e+06 L1.4194e+07,1.90216e+06 L1.4222e+07,1.92792e+06 L1.425e+07,1.9217e+06 L1.4278e+07,1.90382e+06 L1.4306e+07,1.93923e+06 L1.4334e+07,1.93906e+06 L1.4362e+07,1.91111e+06 L1.439e+07,1.92609e+06 L1.4418e+07,1.98988e+06 L1.4446e+07,1.99237e+06 L1.4474e+07,1.96164e+06 L1.4502e+07,1.91434e+06 L1.453e+07,1.92845e+06 L1.4558e+07,1.92938e+06 L1.4586e+07,1.97891e+06 L1.4614e+07,1.92474e+06 L1.4642e+07,1.88578e+06 L1.467e+07,1.88807e+06 L1.467e+07,1.38698e+06 L1.4642e+07,1.41426e+06 L1.4614e+07,1.50566e+06 L1.4586e+07,1.57168e+06 L1.4558e+07,1.53618e+06 L1.453e+07,1.53467e+06 L1.4502e+07,1.5466e+06 L1.4474e+07,1.63623e+06 L1.4446e+07,1.67034e+06 L1.4418e+07,1.68495e+06 L1.439e+07,1.60206e+06 L1.4362e+07,1.57093e+06 L1.4334e+07,1.61379e+06 L1.4306e+07,1.63722e+06 L1.4278e+07,1.58519e+06 L1.425e+07,1.61923e+06 L1.4222e+07,1.62974e+06 L1.4194e+07,1.6057e+06 L1.4166e+07,1.61841e+06 L1.4138e+07,1.62337e+06 L1.411e+07,1.62691e+06 L1.4082e+07,1.64055e+06 L1.4054e+07,1.63056e+06 L1.4026e+07,1.60358e+06 L1.3998e+07,1.62985e+06 L1.397e+07,1.64742e+06 L1.3942e+07,1.64888e+06 L1.3914e+07,1.67378e+06 L1.3886e+07,1.72036e+06 L1.3858e+07,1.77e+06 L1.383e+07,1.76302e+06 L1.3802e+07,1.80022e+06 L1.3774e+07,1.79173e+06 L1.3746e+07,1.77374e+06 L1.3718e+07,1.81986e+06 L1.369e+07,1.8329e+06 L1.3662e+07,1.85257e+06 L1.3634e+07,1.8678e+06 L1.3606e+07,1.85602e+06 L1.3578e+07,1.90136e+06 L1.355e+07,1.90713e+06 L1.3522e+07,1.93649e+06 L1.3494e+07,1.9247e+06 L1.3466e+07,1.91066e+06 L1.3438e+07,1.91366e+06 L1.341e+07,1.94031e+06 L1.3382e+07,1.94491e+06 L1.3354e+07,1.94897e+06 L1.3326e+07,1.92752e+06 L1.3298e+07,1.90276e+06 L1.327e+07,1.87209e+06 L1.3242e+07,1.89508e+06 L1.3214e+07,1.88776e+06 L1.3186e+07,1.87405e+06 L1.3158e+07,1.82852e+06 L1.313e+07,1.8199e+06 L1.3102e+07,1.80069e+06 L1.3074e+07,1.7864e+06 L1.3046e+07,1.78446e+06 L1.3018e+07,1.77944e+06 L1.299e+07,1.76218e+06 L1.2962e+07,1.74046e+06 L1.2934e+07,1.74674e+06 L1.2906e+07,1.74676e+06 L1.2878e+07,1.76755e+06 L1.285e+07,1.7598e+06 L1.2822e+07,1.77614e+06 L1.2794e+07,1.76066e+06 L1.2766e+07,1.74811e+06 L1.2738e+07,1.79595e+06 L1.271e+07,1.80665e+06 L1.2682e+07,1.83099e+06 L1.2654e+07,1.84179e+06 L1.2626e+07,1.84633e+06 L1.2598e+07,1.8844e+06 L1.257e+07,1.90021e+06 L1.2542e+07,1.88274e+06 L1.2514e+07,1.87734e+06 L1.2486e+07,1.90564e+06 L1.2458e+07,1.89939e+06 L1.243e+07,1.88768e+06 L1.2402e+07,1.85087e+06 L1.2374e+07,1.87231e+06 L1.2346e+07,1.83231e+06 L1.2318e+07,1.80512e+06 L1.229e+07,1.79651e+06 L1.2262e+07,1.7804e+06 L1.2234e+07,1.75742e+06 L1.2206e+07,1.74895e+06 L1.2178e+07,1.72625e+06 L1.215e+07,1.68589e+06 L1.2122e+07,1.64698e+06 L1.2094e+07,1.59316e+06 L1.2066e+07,1.53769e+06 L1.2038e+07,1.50178e+06 L1.201e+07,1.46252e+06 L1.1982e+07,1.45299e+06 L1.1954e+07,1.41035e+06 L1.1926e+07,1.32699e+06 L1.1898e+07,945646"/>
+</g>
+
+<g fill="none" stroke="#8d04af" stroke-opacity="1" stroke-width="4" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="1189.8,169.362 1192.6,165.585 1195.4,164.297 1198.2,163.667 1201,165.957 1203.8,168.392 1206.6,171.701 1209.4,174.41 1212.2,177.821 1215,180.751 1217.8,183.534 1220.6,186.17 1223.4,188.609 1226.2,190.577 1229,192.374 1231.8,193.633 1234.6,194.706 1237.4,195.335 1240.2,195.823 1243,196.046 1245.8,196.027 1248.6,195.697 1251.4,195.279 1254.2,194.671 1257,194.258 1259.8,193.392 1262.6,192.817 1265.4,192.441 1268.2,191.973 1271,191.279 1273.8,190.606 1276.6,190.13 1279.4,189.943 1282.2,189.898 1285,190.235 1287.8,190.984 1290.6,191.562 1293.4,192.486 1296.2,193.255 1299,194.224 1301.8,195.221 1304.6,196.401 1307.4,197.506 1310.2,198.526 1313,199.649 1315.8,200.625 1318.6,201.425 1321.4,202.168 1324.2,202.886 1327,203.426 1329.8,204.076 1332.6,204.468 1335.4,204.748 1338.2,204.807 1341,204.862 1343.8,204.675 1346.6,203.897 1349.4,203.5 1352.2,203.112 1355,202.741 1357.8,202.309 1360.6,201.686 1363.4,201.172 1366.2,200.459 1369,199.428 1371.8,198.678 1374.6,197.791 1377.4,196.719 1380.2,195.728 1383,194.707 1385.8,193.905 1388.6,192.691 1391.4,191.784 1394.2,190.57 1397,189.232 1399.8,188.045 1402.6,186.874 1405.4,185.967 1408.2,184.689 1411,183.74 1413.8,182.847 1416.6,181.76 1419.4,180.73 1422.2,179.9 1425,179.071 1427.8,178.372 1430.6,177.8 1433.4,177.09 1436.2,176.65 1439,176.212 1441.8,175.717 1444.6,175.325 1447.4,174.759 1450.2,174.114 1453,173.589 1455.8,173.444 1458.6,173.124 1461.4,172.8 1464.2,172.647 1467,172.216 " />
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,859.75,196.325)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >PSTH R2</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="1638,296 1953,296 " />
+<polyline fill="none" vector-effect="none" points="1666.64,305.45 1666.64,296 " />
+<polyline fill="none" vector-effect="none" points="1953,305.45 1953,296 " />
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,828.318,174.825)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >0</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,971.5,174.825)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >1</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0,-0.5,0.5,0,761.175,113.5)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >neurons</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="1638,296 1638,28 " />
+<polyline fill="none" vector-effect="none" points="1628.55,296 1638,296 " />
+<polyline fill="none" vector-effect="none" points="1628.55,28 1638,28 " />
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,798.675,154.25)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >0</text>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.5,0,0,0.5,768.675,20.25)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.421875" font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+ >1000</text>
+</g>
+
+<g fill="#000000" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.638e+07,1.95232e+06 L1.638e+07,2.96e+06 L1.66664e+07,2.96e+06 L1.66664e+07,1.95232e+06 L1.638e+07,1.95232e+06"/>
+</g>
+
+<g fill="#000000" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.66664e+07,2.58748e+06 L1.66664e+07,2.96e+06 L1.69527e+07,2.96e+06 L1.69527e+07,2.58748e+06 L1.66664e+07,2.58748e+06"/>
+</g>
+
+<g fill="#000000" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.69527e+07,2.44008e+06 L1.69527e+07,2.96e+06 L1.72391e+07,2.96e+06 L1.72391e+07,2.44008e+06 L1.69527e+07,2.44008e+06"/>
+</g>
+
+<g fill="#000000" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.72391e+07,2.223e+06 L1.72391e+07,2.96e+06 L1.75255e+07,2.96e+06 L1.75255e+07,2.223e+06 L1.72391e+07,2.223e+06"/>
+</g>
+
+<g fill="#000000" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.75255e+07,1.95768e+06 L1.75255e+07,2.96e+06 L1.78118e+07,2.96e+06 L1.78118e+07,1.95768e+06 L1.75255e+07,1.95768e+06"/>
+</g>
+
+<g fill="#000000" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.78118e+07,1.73256e+06 L1.78118e+07,2.96e+06 L1.80982e+07,2.96e+06 L1.80982e+07,1.73256e+06 L1.78118e+07,1.73256e+06"/>
+</g>
+
+<g fill="#000000" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.80982e+07,1.42436e+06 L1.80982e+07,2.96e+06 L1.83845e+07,2.96e+06 L1.83845e+07,1.42436e+06 L1.80982e+07,1.42436e+06"/>
+</g>
+
+<g fill="#000000" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.83845e+07,1.05988e+06 L1.83845e+07,2.96e+06 L1.86709e+07,2.96e+06 L1.86709e+07,1.05988e+06 L1.83845e+07,1.05988e+06"/>
+</g>
+
+<g fill="#000000" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.86709e+07,389880 L1.86709e+07,2.96e+06 L1.89573e+07,2.96e+06 L1.89573e+07,389880 L1.86709e+07,389880"/>
+</g>
+
+<g fill="#000000" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.89573e+07,539960 L1.89573e+07,2.96e+06 L1.92436e+07,2.96e+06 L1.92436e+07,539960 L1.89573e+07,539960"/>
+</g>
+
+<g fill="#000000" fill-opacity="0.2" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.92436e+07,1.84244e+06 L1.92436e+07,2.96e+06 L1.953e+07,2.96e+06 L1.953e+07,1.84244e+06 L1.92436e+07,1.84244e+06"/>
+</g>
+
+<g fill="none" stroke="#212121" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="1638,296 1638,195.232 1666.64,195.232 1666.64,296 1666.64,296 " />
+</g>
+
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="1666.64,258.748 1695.27,258.748 " />
+</g>
+
+<g fill="none" stroke="#212121" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="1695.27,296 1695.27,296 1695.27,244.008 1723.91,244.008 " />
+<polyline fill="none" vector-effect="none" points="1723.91,296 1723.91,296 1723.91,222.3 1752.55,222.3 " />
+<polyline fill="none" vector-effect="none" points="1752.55,296 1752.55,296 1752.55,195.768 1781.18,195.768 " />
+<polyline fill="none" vector-effect="none" points="1781.18,296 1781.18,296 1781.18,173.256 1809.82,173.256 " />
+<polyline fill="none" vector-effect="none" points="1809.82,296 1809.82,296 1809.82,142.436 1838.45,142.436 " />
+<polyline fill="none" vector-effect="none" points="1838.45,296 1838.45,296 1838.45,105.988 1867.09,105.988 " />
+<polyline fill="none" vector-effect="none" points="1867.09,296 1867.09,296 1867.09,38.988 1895.73,38.988 1895.73,296 1895.73,296 " />
+<polyline fill="none" vector-effect="none" points="1895.73,53.996 1924.36,53.996 1924.36,296 1924.36,296 " />
+<polyline fill="none" vector-effect="none" points="1924.36,184.244 1953,184.244 1953,296 " />
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.6976e+07,213500 L1.67456e+07,213500 L1.68608e+07,413000 L1.6976e+07,213500"/>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1686.08,41.3 L1674.56,21.35 L1697.6,21.35 L1686.08,41.3"/>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.87088e+07,213500 L1.84784e+07,213500 L1.85936e+07,413000 L1.87088e+07,213500"/>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1859.36,41.3 L1847.84,21.35 L1870.88,21.35 L1859.36,41.3"/>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="none" transform="matrix(5e-05,0,0,5e-05,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.92265e+07,213500 L1.89961e+07,213500 L1.91113e+07,413000 L1.92265e+07,213500"/>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(0.5,0,0,0.5,0,0)"
+font-family="Arial" font-size="36" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1911.13,41.3 L1899.61,21.35 L1922.65,21.35 L1911.13,41.3"/>
+</g>
+</g>
+</svg>
