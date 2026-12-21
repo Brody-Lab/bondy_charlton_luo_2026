@@ -1,0 +1,13 @@
+recording_id,event,time_window,accuracy,ntrials
+A324_2023_07_19a,nTc,200ms,50,118
+A324_2023_07_19a,nTc_shuffled,200ms,47.0588226318359,118
+A324_2023_07_19a,fixation,200ms,50,118
+A324_2023_07_20,nTc,200ms,50,211
+A324_2023_07_20,nTc_shuffled,200ms,50,211
+A324_2023_07_20,fixation,200ms,50,211
+A324_2023_07_19a,nTc,400ms,50,69
+A324_2023_07_19a,nTc_shuffled,400ms,50,69
+A324_2023_07_19a,fixation,400ms,55,69
+A324_2023_07_20,nTc,400ms,50,97
+A324_2023_07_20,nTc_shuffled,400ms,50,97
+A324_2023_07_20,fixation,400ms,50,97
