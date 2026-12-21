@@ -31,6 +31,9 @@ noiseFloor = mean(mean(corrMat(is_upper_triag)));
 idx_above = find(diagLow > noiseFloor & offsets <= 0);
 if isempty(idx_above)
     disp('No diagonal is significantly above noise.');
+    pixel_idx = [];
+    n_pixels = 0;
+    return
 end
 
 % first_idx = idx_above(find(diff(idx_above)~=1, 1, 'last') + 1);
